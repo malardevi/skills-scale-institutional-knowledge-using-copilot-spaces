@@ -1,16 +1,20 @@
-# Scale institutional knowledge using Copilot Spaces
+# OctoAcme Project Management Docs
 
-<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
+## Overview
 
-Hey malardevi!
+OctoAcme manages projects through a structured lifecycle: initiation, planning, execution and tracking, release and deployment, and retrospective improvement. Projects begin with stakeholder alignment, measurable outcomes, and a lightweight project one-pager. Planning turns approved work into a prioritized backlog with acceptance criteria, a Definition of Done, estimates, dependencies, risks, milestones, and a test and release approach.
 
-Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
+During delivery, teams use project boards and regular standups, delivery syncs, demos, and stakeholder updates to maintain visibility. The Project Manager coordinates schedules, risks, dependencies, and communications; the Product Manager owns outcomes and prioritization; developers implement, test, and review changes; QA validates quality and acceptance; and stakeholders provide input and approvals. Risks are tracked in a shared register and escalated through team, PM, Product Lead, and Sponsor levels as needed.
 
-Remember, it's self-paced so feel free to take a break! ☕️
+Quality is built into the workflow. Pull requests remain small when practical, link to issues and acceptance criteria, run automated tests and linting in CI, receive review approval, and include test evidence. Releases require passing checks, prepared smoke tests, rollback or mitigation plans, post-deployment verification, and stakeholder and support communication. Retrospectives convert learnings into owned, dated action items that are tracked and reviewed for continuous improvement.
 
-[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/malardevi/skills-scale-institutional-knowledge-using-copilot-spaces/issues/1)
+## Process documents
 
----
-
-&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
-
+- [Project Management Overview](docs/octoacme-project-management-overview.md)
+- [Project Initiation Guide](docs/octoacme-project-initiation.md)
+- [Project Planning](docs/octoacme-project-planning.md)
+- [Execution & Tracking](docs/octoacme-execution-and-tracking.md)
+- [Risk Management & Communication](docs/octoacme-risks-and-communication.md)
+- [Release & Deployment Guide](docs/octoacme-release-and-deployment.md)
+- [Retrospective & Continuous Improvement](docs/octoacme-retrospective-and-continuous-improvement.md)
+- [Roles & Personas](docs/octoacme-roles-and-personas.md)
